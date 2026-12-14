@@ -1,0 +1,9 @@
+{
+  "updateEnabled": false,
+  "versionCode": 1,
+  "versionName": "1.0",
+  "forceJoinTelegram": false,
+  "telegramChannelUrl": "https://t.me/YourChannel",
+  "updatedAt": "2026-01-01T00:00:00Z",
+  "message": "New update available."
+}
